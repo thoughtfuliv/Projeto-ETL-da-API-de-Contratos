@@ -12,7 +12,7 @@ Os dados das tabelas finais são carregados no Power BI, oferecendo insights vis
 
 ## Arquitetura do Projeto
 
-![alt text](Arquitetura do Projeto.png)
+![alt text](Arquitetura.png)
 
 Dados extraídos para o PostgreSQL:
 ![alt text](PostgreSQL.png)
